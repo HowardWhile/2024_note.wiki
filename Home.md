@@ -11,6 +11,10 @@ Welcome to the 2024_note wiki!
 [2019](https://github.com/HowardWhile/2019_note/wiki)
 
 ---
+- **[ROS](../previous/2019_note.wiki/ROS.md)**
+- **[Docker](Docker)**
+- **[WebAPI](WebAPI)**
+- **[Whisper](Whisper)**
 - **[ROS](ROS)**
 
 ---
