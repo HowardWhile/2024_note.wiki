@@ -47,3 +47,14 @@ https://forums.developer.nvidia.com/t/set-up-axis-to-z-not-y/276969
 ![image-20240711113129036](./pic/Omniverse/image-20240711113129036.png)
 
 ![image-20240711132848724](./pic/Omniverse/image-20240711132848724.png)
+
+
+
+### 原本可以加入的Assetes怎麼看不到了
+
+會出現這樣的錯誤訊息
+
+[![image-20240711150401275](./pic/Omniverse/image-20240711150401275.png)](https://youtu.be/jR5Qq7TMUCM)
+
+其實只是顯示的比例的問題 https://youtu.be/jR5Qq7TMUCM
+
