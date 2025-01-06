@@ -1,5 +1,71 @@
 # ROS
 
+## Isaac ROS
+
+
+
+### cuMotion
+
+簡化run_dev.sh的指令`_ws_isaac_ros`
+
+```shell
+alias _ws_isaac_ros='cd ${ISAAC_ROS_WS}/src/isaac_ros_common && ./scripts/run_dev.sh -b'
+```
+
+重開docker需要重新設定的環境指令
+
+```shell
+_ws_isaac_ros
+```
+
+```shell
+rosdep update && rosdep install --from-paths ${ISAAC_ROS_WS}/src/isaac_ros_cumotion/isaac_ros_cumotion --ignore-src -y
+```
+
+
+
+終端機1 cumotion planner
+
+```shell
+_ws_isaac_ros
+```
+
+```shell
+rosdep update && rosdep install --from-paths ${ISAAC_ROS_WS}/src/isaac_ros_cumotion/isaac_ros_cumotion --ignore-src -y
+. install/setup.bash
+ros2 run isaac_ros_cumotion cumotion_planner_node --ros-args \
+-p robot:=$(ros2 pkg prefix --share fanuc_description)/urdf/fanuc.xrdf \
+-p urdf_path:=$(ros2 pkg prefix --share fanuc_description)/urdf/fanuc.urdf
+```
+
+
+
+終端機2 moveit
+
+```shell
+_ws_isaac_ros
+```
+
+```shell
+. install/setup.bash
+ros2 launch fanuc_moveit_config demo.launch.py ros2_control_hardware_type:=isaac
+```
+
+
+
+終端機3 gui
+
+```shell
+_ws_ros
+ros2 run fanuc_gui task_manager
+```
+
+
+
+
+
+
+
 ## share
 
 ### IDE

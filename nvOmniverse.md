@@ -1,5 +1,22 @@
 # Omniverse
 
+## 想多加一些viewport
+
+https://forums.developer.nvidia.com/t/no-add-viewport-button-available-in-isaac-sim/238048
+
+## CUDA
+https://developer.nvidia.com/cuda-downloads
+
+## NVIDIA Container Toolkit
+https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html#configuring-docker
+
+Docker指令不用sudo執行的方法
+https://medium.com/devops-technical-notes-and-manuals/how-to-run-docker-commands-without-sudo-280adadd19814198f
+
+## cuMotion
+https://nvidia-isaac-ros.github.io/repositories_and_packages/isaac_ros_cumotion/index.html
+
+
 
 
 ## 方向與角度
